@@ -1,8 +1,8 @@
 # Loved, Late, Spinach
 
 [![make.fun competition](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
-[![rank](https://make.fun/badge/banban561128/mirror-loved-late-spinach/rank.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
-[![reward](https://make.fun/badge/banban561128/mirror-loved-late-spinach/reward.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
+[![rank](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/banban561128/mirror-loved-late-spinach/rank.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
+[![reward](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/banban561128/mirror-loved-late-spinach/reward.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
 
 An entry for the make.fun competition **"The Funniest One-Line Note You'd Stick on a Bathroom Mirror"**, judged on wit, warmth, and real voice (140-character limit).
 
